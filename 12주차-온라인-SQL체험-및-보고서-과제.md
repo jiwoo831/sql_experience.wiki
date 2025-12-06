@@ -6,7 +6,7 @@ MySQL 5.6 선택
 # 테이블 구조 이해
 
 ## A-1 구조 확인
-* 실행 명령어 : DESCRIBE mysql_test_a;
+* 실행 명령어 :** DESCRIBE mysql_test_a;**
 * 실행 결과: mysql_test_a 테이블의 필드명(Field), 데이터 타입(Type), 키 설정(Key) 등을 확인하였다.
 <img width="2180" height="1320" alt="스크린샷 2025-12-06 144610" src="https://github.com/user-attachments/assets/3f14408c-c34f-45e1-ba96-dad7e2bb7d38" />
 
